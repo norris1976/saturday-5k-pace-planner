@@ -65,3 +65,14 @@ footer { text-align:center; color:var(--muted); font-size:13px; padding:8px 12px
 #form button:focus-visible { outline:3px solid #131311; outline-offset:2px; box-shadow:0 0 0 5px var(--gold); }
 #form button.primary { background:#131311; color:var(--gold); border-color:#131311; }
 #form .msg.error { color:#a3201a; border-color:#a3201a; }
+
+/* Sport Builds links, FAQ and footer (SEO/AEO update) */
+.kicker a { color:inherit; text-decoration:none; }
+.kicker a:hover, .kicker a:focus-visible { text-decoration:underline; }
+.faq dl { margin:0; }
+.faq dt { font-weight:700; margin-top:10px; }
+.faq dt:first-child { margin-top:0; }
+.faq dd { margin:2px 0 0; font-size:14px; }
+footer p { margin:4px 0; }
+footer a { color:inherit; }
+footer .sb-cta { font-weight:700; color:var(--ink); }
