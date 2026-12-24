@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://5k.sportbuilds.co/sitemap.xml
